@@ -909,7 +909,7 @@
               "description": "The logging configuration for this container",
               "properties": {
                 "Type": {
-                  "description": "Name of the logging driver used for the container or \"none\"\nif logging is disabled.",
+                  "description": "Name of the logging driver used for the container or \"none\"\nif logging is disabled.\n\nThe logging drivers that are available depend on the platform\nand on how the daemon was built. The `Plugins.Log` field of\nthe [`/info`](#operation/SystemInfo) response lists the\nlogging drivers that are available.",
                   "type": "string",
                   "enum": [
                     "local",
@@ -7644,7 +7644,7 @@
           ]
         },
         "Log": {
-          "description": "Names of available logging-drivers, and logging-driver plugins.",
+          "description": "Names of available logging-drivers, and logging-driver plugins.\n\nThe list of logging-drivers depends on the platform and on how the\ndaemon was built.\n",
           "type": "array",
           "items": {
             "type": "string"
