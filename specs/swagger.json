@@ -5637,7 +5637,10 @@
               "enum": [
                 "updating",
                 "paused",
-                "completed"
+                "completed",
+                "rollback_started",
+                "rollback_paused",
+                "rollback_completed"
               ]
             },
             "StartedAt": {
